@@ -5,6 +5,7 @@ const cors = require('cors');
 
 const userRoutes = require('./routes/userRoutes');
 const anniversaireRoutes = require('./routes/anniversaireRoute');
+const adminRoutes = require('./routes/adminRoute');
 
 const app = express();
 const port = 3003;
@@ -15,6 +16,7 @@ app.use(express.json());
 
 app.use('/users', userRoutes);
 app.use('/anniversaire', anniversaireRoutes);
+app.use('/admin', adminRoutes);
 
 
 app.get('/', (req, res) => {
